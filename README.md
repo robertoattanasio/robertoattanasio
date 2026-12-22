@@ -6,7 +6,6 @@ More about my work, music and writing is on [robertoattanasio.com](https://rober
 
 ## Open-source projects
 
-- [rib-ui](https://github.com/robertoattanasio/rib-ui) — unstyled React components built on native elements, with consistent parts and props.
 - [margo-ui](https://github.com/robertoattanasio/margo-ui) — a React component kit in plain CSS, built on rib-ui.
 - [react-graft](https://github.com/robertoattanasio/react-graft) — create a typed React context from a hook.
 - [react-renderable](https://github.com/robertoattanasio/react-renderable) — declarative primitives for conditional and list rendering.
