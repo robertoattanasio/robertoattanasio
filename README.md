@@ -2,7 +2,8 @@
 
 Frontend developer based in Rome, Italy. I build web interfaces and tools. My background also includes sound design, music and composition.
 
-More about my work, music and writing is on [robertoattanasio.com](https://robertoattanasio.com).
+Developer Hub: [dev.robertoattanasio.com](https://dev.robertoattanasio.com)
+More about me, my music and writing [robertoattanasio.com](https://robertoattanasio.com).
 
 ## Open-source projects
 
@@ -16,4 +17,4 @@ More about my work, music and writing is on [robertoattanasio.com](https://rober
 
 ## Links
 
-[Developer site](https://dev.robertoattanasio.com) · [npm](https://www.npmjs.com/~robertoattanasio) · [LinkedIn](https://www.linkedin.com/in/robertoattanasio90/) · [Spotify](https://open.spotify.com/intl-it/artist/4fxSvYRPo3oYerTlk5QdD4)
+[npm](https://www.npmjs.com/~robertoattanasio) · [LinkedIn](https://www.linkedin.com/in/robertoattanasio90/) · [Spotify](https://open.spotify.com/intl-it/artist/4fxSvYRPo3oYerTlk5QdD4)
