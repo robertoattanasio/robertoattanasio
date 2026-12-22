@@ -2,7 +2,8 @@
 
 Frontend developer based in Rome, Italy. I build web interfaces and tools. My background also includes sound design, music and composition.
 
-Developer Hub: [dev.robertoattanasio.com](https://dev.robertoattanasio.com)
+Developer Hub: [dev.robertoattanasio.com](https://dev.robertoattanasio.com).
+
 More about me, my music and writing [robertoattanasio.com](https://robertoattanasio.com).
 
 ## Open-source projects
